@@ -11,7 +11,7 @@ IGStories is a free tool for viewing Instagram stories anonymously.
 
 Visit our website for more guides:
 
-https://igstories.website/
+<a href="https://wheonfinance.com">IGStories</a>
 
 ## Helpful Articles
 
